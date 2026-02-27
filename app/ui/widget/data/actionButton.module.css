@@ -1,0 +1,5 @@
+.action-button {
+  height: 48px;
+  width: 128px;
+  --md-elevated-button-label-text-size: 16px;
+}

@@ -1,0 +1,28 @@
+body.dark-mode {
+  --container-highlight-background-color: var(
+    --md-sys-color-on-primary-container
+  );
+  --container-highlight-box-shadow: inset 0 0 8px 2px
+      hsl(from var(--md-sys-color-on-secondary-container) h s 60),
+    0 0 8px 2px #000;
+
+  --text-color: #fff;
+  --text-color-reverse: #000;
+  --default-container-color: #000;
+  --text-on-light-colored-container: var(--md-sys-color-on-primary, #000);
+}
+
+body {
+  --container-highlight-background-color: var(--md-sys-color-primary-container);
+  --container-highlight-box-shadow: inset 0 0 8px 2px
+      hsl(from var(--md-sys-color-primary-container) h s 60),
+    0 0 8px 2px #fff;
+
+  --text-color: #000;
+  --text-color-reverse: #fff;
+  --default-container-color: #fff;
+  --text-on-light-colored-container: #000;
+
+  /*深色浅色通用*/
+  --page-background: var(--md-sys-color-surface);
+}

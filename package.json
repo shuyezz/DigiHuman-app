@@ -1,0 +1,38 @@
+{
+  "name": "digitalhuman-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@lit/react": "^1.0.5",
+    "@material/material-color-utilities": "^0.3.0",
+    "bcrypt": "^5.1.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.3.30",
+    "mysql2": "^3.11.0",
+    "next": "14.2.7",
+    "react": "18.3.1",
+    "react-colorful": "^5.6.1",
+    "react-dom": "18.3.1",
+    "react-hot-toast": "^2.4.1",
+    "react-material-web": "^2.0.0",
+    "react-modal": "^3.16.1",
+    "use-debounce": "^10.0.3",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/node": "^20.16.3",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/react-modal": "^3.16.3",
+    "eslint": "^8",
+    "eslint-config-next": "15.0.0-rc.0",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+.login-button {
+  width: 80%;
+  padding: 12px;
+  background-color: var(--md-sys-color-surface-variant);
+  border-radius: 24px;
+  margin: 50px auto;
+  display: flex;
+  color: #181616;
+}
